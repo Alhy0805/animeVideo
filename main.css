@@ -1,0 +1,1090 @@
+/*global rules for a lot*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Home Section */
+body {
+  font-family: sans-serif;
+  overflow-x: hidden;
+  color: white;
+  background-color: black;
+}
+.crossIcon,
+.userIcon,
+.searchIcon,
+.notifIcon,
+.filterBtn,
+.homeBtn{
+  height: 20px;
+}
+
+#header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 1), transparent);
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.homeWrapper{
+ width: 100vw;
+ display: flex;
+ justify-content: end;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  column-gap: 20em;
+}
+
+.textLogo {
+  width: 100px;
+  filter: drop-shadow(0 4px 10px black);
+}
+
+.nav a,
+.watchPlatformHome {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.watchPlatformHomeContainer {
+  display: flex;
+  justify-content: end;
+  margin-top: 10px;
+}
+
+.watchPlatformHome:hover,
+.watchPlatformHome:active,
+.nav a:hover,
+.nav a.active {
+  color: #fff;
+}
+
+.header-right {
+  display: flex;
+  gap: 1rem;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+#hero-banner {
+  position: relative;
+  height: 85vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #000, transparent, transparent);
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-details {
+  max-width: 600px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+  color: #750001;
+  filter: drop-shadow(0 4px 10px black);
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+input[type="text"].searchArea {
+  background: transparent;
+  backdrop-filter: blur(0px);
+  border: none;
+  width: 150px;
+  border-bottom: 2px solid #555;
+  padding: 8px 5px 8px 5px;
+  color: white;
+  outline: none;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+input[type="text"].searchArea:focus {
+  border-bottom-color: red;
+  backdrop-filter: blur(4px);
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.cardListBackground{
+  display: none;
+  width: fit-content;
+  background-color: rgba(255, 255, 255, 0.044);
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-bottom: 30px;
+  border-radius: 10px;
+}
+
+.cardList {
+  padding-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.animeCardContainer {
+  width: 180px;
+  height: 240px;
+  position: relative;
+}
+
+.animeCardVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 215px;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: opacity 0.2s;
+}
+
+.animeCardVideo video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.animeCardImage img {
+  z-index: 10;
+  width: 180px;
+  height: 215px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.animeCardInfo {
+  position: absolute;
+  bottom: -11px;
+  left: 0;
+  z-index: 20;
+}
+
+.cardListTitle {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: 0.3s;
+  z-index: 10;
+}
+.cardListTitle:hover {
+  color: rgb(255, 0, 0);
+  transition: 0.3s;
+  cursor: pointer;
+}
+.animeCardVideo video {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: 0.3s;
+  z-index: 10;
+}
+.animeCardVideo video:hover {
+  color: rgb(255, 0, 0);
+  transition: 0.3s;
+  cursor: pointer;
+}
+.cardListEp {
+  font-size: small;
+  color: rgba(255, 255, 255, 0.4);
+}
+.searchWrapper {
+  position: relative;
+}
+#searchResultArea {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  width: 150px;
+  height: auto;
+  max-height: 200px;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 100000;
+  overflow-y: scroll;
+}
+
+.searchTitle,
+.searchTitle:link,
+.searchTitle:visited,
+.searchTitle:active {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.searchTitle:hover {
+  color: black;
+  transition: 0.1s;
+}
+.searchItem:hover {
+  background-color: white;
+  transition: 0.3s;
+}
+
+/*Log in part to ha*/
+
+#form {
+  border: none;
+  width: 300px;
+  background: linear-gradient(to bottom, #750001, black);
+  display: flex;
+  width: 350px;
+  height: 350px;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 12px;
+  z-index: 5000;
+}
+input[type="password"].logss,
+input[type="email"].logss,
+input[type="submit"].logss {
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid white;
+  color: white;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input[type="password"].logss:focus,
+input[type="email"].logss:focus,
+input[type="submit"].logss:focus {
+  outline: none;
+  border-bottom: #000;
+}
+
+/*acc to para sa delete func */
+
+.CcloseBtn {
+  position: absolute;
+  border-radius: 50%;
+  width: 20px;
+  left: 90%;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 3px;
+  cursor: pointer;
+}
+#wasplogo {
+  width: 150px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -270%);
+  filter: drop-shadow(0 4px 10px black);
+  z-index: 5001;
+}
+.login a {
+  text-decoration: none;
+  color: #555;
+  transition: 0.4s;
+}
+#submit {
+  color: rgba(255, 255, 255, 0.692);
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.397);
+  background: rgba(255, 255, 255, 0.068);
+  overflow: hidden;
+  font-size: 0.9rem;
+  font-weight: 600;
+  gap: 8px;
+  border-radius: 5px;
+  margin: 0 5px;
+  transition: 0.2s;
+  width: 190px;
+  border: 1px solid transparent;
+}
+#submit:hover {
+  border-color: rgba(255, 255, 255, 0.623);
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.144),
+    rgba(255, 255, 255, 0.247),
+    rgba(255, 255, 255, 0.39)
+  );
+  box-shadow: 0 6px rgba(255, 255, 255, 0.623);
+  transform: translateY(-6px);
+}
+#submit:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+.forgetPass:hover,
+.newAccRegister:hover {
+  transition: 0.4s;
+  color: white;
+}
+
+/*anime info list na to*/
+.anime_info_container {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  z-index: 500000;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.anime_info_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 410px;
+  background-color: rgba(255, 0, 0, 0.1);
+  height: 410px;
+  border-radius: 10px;
+}
+
+.anime_info {
+  display: grid;
+  grid-template-columns: 70px 70px 70px 70px 70px;
+  grid-template-rows: 70px 70px 70px 70px 70px;
+  grid-template-areas:
+    "img  img title title title"
+    "img  img genre genre genre"
+    "img  img watch ep add"
+    "desc desc desc desc desc"
+    "desc desc desc desc desc";
+  gap: 10px;
+}
+
+#anime_info_image_holder {
+  background-color: black;
+  grid-area: img;
+  border: none;
+  border-radius: 10px;
+}
+
+#anime_info_image_holder img {
+  object-fit: cover;
+  display: block;
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+}
+
+#anime_info_title_holder {
+  grid-area: title;
+  border: none;
+  display: flex;
+  background-color: black;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+#anime_info_genres_holder {
+  grid-area: genre;
+  border: none;
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  align-items: center;
+  border-radius: 10px;
+}
+#anime_info_addList {
+  grid-area: add;
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  align-items: center;
+  border-radius: 10px;
+}
+
+#anime_info_addList img {
+  width: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#anime_info_addList img:hover {
+  transform: scale(1.2);
+  transition: 0.3s;
+}
+#anime_info_addList img:active {
+  transform: scale(0.9);
+  transition: 0.3s;
+}
+#anime_info_watchNow {
+  grid-area: watch;
+  border: none;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+#anime_info_watchNow img {
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#anime_info_watchNow img:hover {
+  transform: scale(1.4);
+  transition: 0.3s;
+}
+#anime_info_watchNow img:active {
+  transform: scale(0.9);
+  transition: 0.1s;
+}
+
+#anime_info_episodes_holder {
+  grid-area: ep;
+  border: none;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+#anime_info_description_holder {
+  grid-area: desc;
+  border: none;
+  background-color: black;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/*Acc*/
+#aHead {
+  display: flex;
+  justify-content: center;
+}
+
+#aHead h2{
+  text-align: center;
+  border-radius: 30px;
+  padding: 5px;
+  background-color: rgba(255, 255, 255, 0.144);
+  width: 370px;
+}
+#bHead{
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+}
+#bHead h4{
+  text-align: center;
+  border-radius: 30px;
+  padding: 5px;
+  background-color: rgba(255, 255, 255, 0.144);
+  width: 100px;
+  transition: 0.3s;
+}
+#bHead h4:hover{
+  color: red;
+  transition: 0.3s;
+}
+.logOutContainer {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+}
+
+.accountBody{
+  gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.accountBody::-webkit-scrollbar{
+  display: none;
+}
+
+.logOut a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.692);
+  padding: 10px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.397);
+  background: rgba(255, 255, 255, 0.068);
+  overflow: hidden;
+  font-size: 0.9rem;
+  font-weight: 600;
+  gap: 8px;
+  border-radius: 5px;
+  margin: 0 5px;
+  transition: 0.2s;
+  width: 190px;
+  border: 1px solid transparent;
+}
+.logOut a:hover {
+  border-color: rgba(255, 255, 255, 0.623);
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.144),
+    rgba(255, 255, 255, 0.247),
+    rgba(255, 255, 255, 0.39)
+  );
+  box-shadow: 0 6px rgba(255, 255, 255, 0.623);
+  transform: translateY(-6px);
+}
+.logOut a:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+/* watch platform nato */
+#watchPlatformBody {
+  display: block;
+  z-index: 60000;
+}
+.watchPlatformContainer {
+  max-width: 1600px;
+  margin: 0;
+  z-index: 60001;
+  padding: 2rem;
+}
+
+.watch-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.video-section {
+  width: 100%;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.video-player {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.anime-info {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.anime-title {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #ea6666 0%, #a24b4b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.current-episode {
+  color: #9ca3af;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.anime-description {
+  color: #d1d5db;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.anime-description-wrapper {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding-top: 1rem;
+  border-top: 1px solid #2a2a2a;
+}
+
+.anime-description-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.anime-description-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.anime-description-value {
+  font-size: 0.95rem;
+  color: #e5e7eb;
+}
+
+.episodes-section {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.episodes-header {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.episodes-list {
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.episode-item {
+  background: #0f0f0f;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.episode-item:hover {
+  background: #2a2a2a;
+  border-color: #ff0000;
+}
+
+.episode-number {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  min-width: 40px;
+}
+
+.episodes-section::-webkit-scrollbar {
+  width: 8px;
+}
+
+.episodes-section::-webkit-scrollbar-track {
+  background: #0f0f0f;
+  border-radius: 4px;
+}
+
+.episodes-section::-webkit-scrollbar-thumb {
+  background: #ea6666;
+  border-radius: 4px;
+}
+
+.episodes-section::-webkit-scrollbar-thumb:hover {
+  background: #a24b4b;
+}
+
+.profile_pic{
+  display: flex;
+  justify-content: center;
+}
+
+.profile_pic img{
+  width: 100px;
+  border: 2px red solid;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+}
+#picbtn {
+  cursor: pointer;
+  color: #555;
+  transition: 0.5s;
+  text-decoration: none;
+}
+#picbtn:hover{
+  cursor: pointer;
+  color: whitesmoke;
+  transition: 0.5s;
+}
+
+/* cinema */
+
+.cinemaBody {
+            background-color: black;
+            font-family: sans-serif;
+            color: white;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .cinemaVideoPlayer {
+            aspect-ratio: 16/9;
+            width: 480px;
+            margin-top: 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        #cinemaVideo {
+            width: 100%;
+            object-fit: contain;
+            z-index: -10;
+        }
+
+        .cinemaVideoContainer {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        .cinemaTextContainer {
+            display: flex;
+            justify-content: center;
+        }
+
+        .cinemaText {
+            background-color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            padding: 15px;
+            border-radius: 5px;
+            width: fit-content;
+        }
+
+        .cinemaText h1 {
+            color: black;
+        }
+
+        .currentPeopleWatchingContainer {
+            margin-top: 30px;
+        }
+
+        .userContainer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            display: none;
+        }
+
+        .usersProfile {
+            width: 100px;
+            aspect-ratio: 1/1;
+            background-color: red;
+            padding: 2px;
+            border-radius: 50%;
+        }
+
+        .userProfileContainer {
+            padding: 2px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            overflow: hidden;
+            width: fit-content;
+            gap: 5px;
+        }
+
+        .userNames {
+            text-align: center;
+            border-radius: 15px;
+            padding: 8px;
+            font-size: 0.7rem;
+            background-color: rgba(255, 255, 255, 0.044);
+        }
+
+        .joinBtn {
+            width: 50px;
+            color: white;
+            background-color: rgba(255, 0, 0, 0.5);
+            border: none;
+            border-radius: 3px;
+            padding: 5px;
+            font-weight: bold;
+            transition: 0.4s;
+        }
+
+        .joinBtn:hover {
+            transform: scale(1.3);
+            background-color: red;
+            transition: 0.4s;
+        }
+
+        .joinBtn:active {
+            transform: scale(1.1);
+            background-color: rgba(51, 8, 8, 0.5);
+            transition: 0.2s;
+        }
+
+        .joinBtnContainer {
+            display: flex;
+            justify-content: center;
+            margin: 30px;
+        }
+
+        .home_btn {
+            display: flex;
+            justify-content: end;
+        }
+
+        .home_btn img{
+          width: 30px;
+        }
+
+        .comment_section_container {
+            display: none;
+            justify-content: center;
+            gap: 2px;
+            margin: 30px;
+        }
+
+        .commentInputArea textarea {
+            position: relative;
+            z-index: 10;
+            color: white;
+            background-color: black;
+            border: none;
+            border-bottom: 1px white solid;
+            max-width: 150px;
+            max-height: 100px;
+            min-height: 22px;
+            min-width: 150px;
+        }
+
+        .commentInputArea textarea:focus {
+            outline: none;
+            border-bottom: 1px red solid;
+        }
+
+        .comment_section_container input[type="button"] {
+            background-color: rgba(255, 0, 0, 0.5);
+            max-height: 21px;
+            border: none;
+            padding: 2px;
+        }
+
+        .joinNotif {
+            display: none;
+            position: absolute;
+            background-color: green;
+            padding: 5px;
+            border-bottom-right-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+        #userNumber{
+            color: green;
+        }
+        .comment_section{
+            position: absolute;
+            background-color: rgba(255, 255, 255, 0.1);
+            width: 150px;
+            height: 300px;
+            overflow-y: auto;
+        }
+        .body2{
+            display: flex;
+            justify-content: center;
+        }
+        .comment_body{
+            display: none;
+            position: fixed;
+            background-color: rgba(255, 255, 255, 0.1);
+            max-width: 300px;
+            height: 100%;
+            top: 0;
+            left: 0;
+            white-space: normal;
+            overflow-wrap: break-word;
+            z-index: 1;
+            overflow-y: auto;
+        }
+        #comentHead{
+            background-color: rgba(255, 255, 255, 0.09);
+            padding: 10px;
+            text-align: center;
+        }
+        .commentInputArea{
+            display: flex;
+            gap: 5px;
+        }
+        .commentInputArea textarea{
+            width: 80%;
+            max-width: 75%;
+            min-width: 75%;
+            height: 30px;;
+            background-color: transparent;
+            outline: none;
+            border: none;
+            font-size: 17px;
+            overflow: auto;
+            max-height: 30px;
+            min-height: 30px;
+            border-bottom: red 2px solid;
+            padding-top: 8px;
+            resize: none;
+        }
+        .commentInputArea input[type="button"]{
+            background-color: rgba(255, 0, 0, 0.5);
+            height: 30px;
+            width: 20%;
+            border: none;
+            border-radius: 3px;
+            transition: 0.2s;
+        }
+        .commentInputArea input[type="button"]:hover{
+            background-color: red;
+            transition: 0.2s;
+            transform: scale(1.1);
+        }
+        .commentInputArea input[type="button"]:active{
+            transform: scale(1);
+            transition: 0.2s;
+        }
+        .comment_section_true{
+            padding-top: 10px;
+        }
+        .comments{
+            border-bottom: 2px groove black;
+        }
+        .cinemaLogo{
+          display: flex;
+          justify-content: center;
+        }
+        .cinemaLogo img{
+          width: 100px;
+        }
+        .waspLogo{
+          display: flex;
+          justify-content: center;
+        }
+        .waspLogo img{
+          width: 150px;
+        }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .watch-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .episodes-section {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 640px) {
+
+  .header-left{
+    column-gap: 10px;
+  }
+
+.header-content {
+  flex-direction: column;
+}
+
+  .container {
+    padding: 1rem;
+  }
+
+  .anime-title {
+    font-size: 1.5rem;
+  }
+
+  .episodes-section {
+    padding: 1rem;
+  }
+
+  .episode-item {
+    padding: 0.75rem;
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="resources/images/wasp.png" type="image/png">
+</head>
+<body>
+    <div id="signupForm">
+        <form action="usersignup.php" method="post">   
+        <div id="form" class="signup">
+            <img src="./resources/images/wasp.png" alt="wasp" id="wasplogo">
+            <h3>Register</h3>
+            <input type="email" name="email" id="email" placeholder="Email" class="logss" required>
+            <input type="password" name="password" id="password" placeholder="Password" class="logss" required>
+            <input type="password" name="confirm_password" id="confirm_password" placeholder="Confirm Password" class="logss" required>
+
+            <label class="upload-btn" id="picbtn">Upload Image
+            <input type="file" accept="image/*" hidden name="propic">
+            </label>
+            <a href="userlog.html" id="picbtn">Login</a>
+            <input type="submit" id="submit" class="logss" value="Sign Up">
+        </div>
+    </form>
+    </div>
+</body>
+    <script>
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get("error") === "1") {
+                setTimeout(() => {
+                alert("Wrong Password");
+                }, 500); 
+            }
+            if (urlParams.get("error") === "2") {
+                setTimeout(() => {
+                alert("Email Already Exist");
+                }, 500); 
+            }
+    </script>
+</html>

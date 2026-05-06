@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="icon" href="resources/images/wasp.png" type="image/png">
+</head>
+
+<body>
+  <!-- Navs -->
+  <div id="header">
+    <div class="header-content">
+      <div class="header-left">
+        <div class="logo">
+          <a href="home.html"><img src="./resources/images/wasp.png" class="textLogo"></a>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="searchWrapper">
+          <input type="text" class="searchArea" id="searchInput" />
+          <div id="searchResultArea"></div>
+        </div>
+        <button class="icon-btn" aria-label="Search" id="search">
+          <img src="resources/icons/search.png" class="searchIcon" />
+        </button>
+          
+        <a href="account.php">
+          <button class="icon-btn" aria-label="Profile" id="prof">
+            <img src="resources/icons/user.png" class="userIcon" />
+          </button>
+        </a>
+
+        <a href="cinema.php">
+          <button class="icon-btn">
+            <img src="resources/icons/users-alt.png" class="filterBtn">
+          </button>
+        </a>
+
+        <a href="categories.php">
+          <button class="icon-btn">
+            <img src="resources\icons\filter.png" class="filterBtn">
+          </button>
+        </a>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!-- Navs -->
+
+  <!-- Contents -->
+  <div class="anime_info_container" id="animeInfoContainer">
+    <div class="anime_info_wrapper">
+      <div class="anime_info">
+        <div id="anime_info_image_holder">
+          <img src="resources/images/a1.jpeg" id="animeInfoImg">
+        </div>
+        <div id="anime_info_title_holder"></div>
+        <div id="anime_info_genres_holder"></div>
+        <div id="anime_info_watchNow">
+          <a>
+            <img src="resources\icons\play.png" id="watchNow">
+          </a>
+        </div>
+        <div id="anime_info_addList">
+          <img src="resources/icons/plus.png" id="plus">
+        </div>
+        <div id="anime_info_episodes_holder">
+          EP&nbsp;
+          <p id="anime_info_episodes_number"></p>
+        </div>
+        <div id="anime_info_description_holder"></div>
+      </div>
+    </div>
+  </div>
+  <div id="hero-banner">
+    <img src="resources/images/featured1.jpeg" class="hero-image">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-details">
+        <h1 class="hero-title">Frieren: Beyond Journey's End</h1>
+        <p class="hero-description">
+          "After the defeat of the Demon King, the hero party disbands. Frieren, an elf mage with a long lifespan,
+          begins a journey to understand humans, confronting the passage of time, memories of her companions, and the
+          meaning of life itself."
+        </p>
+      </div>
+    </div>
+  </div>
+  <h1 class="Atext">Available Animes</h1>
+  <div class="cardList"></div>
+  <script src="main.js"></script>
+</body>
+
+</html>

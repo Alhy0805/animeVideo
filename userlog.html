@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="resources/images/wasp.png" type="image/png">
+</head>
+<body>
+    <div id="loginForm">
+        <form action="userlogin.php" method="post">   
+        <img src="./resources/images/wasp.png" alt="wasp" id="wasplogo">
+        <div id="form" class="login">
+            <input type="email" name="email" id="email" placeholder="Email" class="logss" required>
+            <input type="password" name="password" id="password" placeholder="Password" class="logss" required>
+            <a href="" class="forgetPass">Forget Password?</a>
+            <a href="signup.html" class="newAccRegister">Register</a>
+            <input type="submit" id="submit" class="logss" value="Login">
+        </div>
+    </form>
+    </div>
+</body>
+        <script>
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get("error") === "-1") {
+                setTimeout(() => {
+                alert("Invalid email or password!");
+                }, 500); 
+            }
+            if (urlParams.get("success") === "1") {
+                setTimeout(() => {
+                alert("WELCOME TO WASP");
+                }, 500); 
+            }
+        </script>
+</html>
